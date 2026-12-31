@@ -1,0 +1,8 @@
+# Reference photos carry GPS metadata and a serial number: never publish them
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+# Exports of the superseded direct-mount design
+out/old_direct_mount/
+__pycache__/
